@@ -1,0 +1,232 @@
+
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Kadeřnictví Větka | Vlasové studio Praha</title>
+<meta name="description" content="Kadeřnictví Větka – dámské střihy, barvení a profesionální péče o vlasy v Praze.">
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f8f5ef;
+    color: #292722;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+header {
+    padding: 25px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    letter-spacing: 5px;
+}
+
+nav a {
+    color: #292722;
+    text-decoration: none;
+    margin-right: 20px;
+    font-size: 14px;
+}
+
+.hero {
+    min-height: 75vh;
+    background: #e7dfd2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 25px;
+}
+
+.subtitle {
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(48px, 8vw, 100px);
+    font-weight: normal;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+h2 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+.button {
+    display: inline-block;
+    background: #292722;
+    color: white;
+    padding: 15px 32px;
+    text-decoration: none;
+    margin-top: 30px;
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+
+.button:hover {
+    background: #746555;
+}
+
+section {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.about p {
+    max-width: 650px;
+    margin: auto;
+}
+
+.services {
+    background: #fffdf9;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.service {
+    border: 1px solid #d8cfc1;
+    padding: 40px 25px;
+}
+
+.service h3 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.price {
+    margin-top: 20px;
+    color: #806b50;
+}
+
+.contact {
+    background: #e7dfd2;
+}
+
+footer {
+    background: #292722;
+    color: #e7dfd2;
+    text-align: center;
+    padding: 30px;
+    font-size: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">VĚTKA</div>
+    <nav>
+        <a href="#onas">O nás</a>
+        <a href="#sluzby">Služby</a>
+        <a href="#kontakt">Kontakt</a>
+    </nav>
+</header>
+
+<main>
+
+<div class="hero">
+    <p class="subtitle">Private hair studio · Praha</p>
+    <h1>Krása v<br>jednoduchosti.</h1>
+    <p>Výjimečná péče. Přirozená elegance. Čas jen pro vás.</p>
+    <a class="button" href="#kontakt">OBJEDNAT SE</a>
+</div>
+
+<section class="about" id="onas">
+    <p class="subtitle">Our philosophy</p>
+    <h2>Více než kadeřnictví.</h2>
+    <p>
+        Věříme, že skutečná krása spočívá v přirozenosti.
+        Ke každému klientovi přistupujeme individuálně
+        a vytváříme účesy, které podtrhují jeho osobnost.
+        Dopřejte si chvíli klidu a profesionální péče.
+    </p>
+</section>
+
+<section class="services" id="sluzby">
+    <p class="subtitle">Our services</p>
+    <h2>Naše služby</h2>
+
+    <div class="cards">
+
+        <div class="service">
+            <h3>Dámský střih</h3>
+            <p>Precizní střih přizpůsobený vašemu stylu.</p>
+            <p class="price">Od 850 Kč</p>
+        </div>
+
+        <div class="service">
+            <h3>Barvení vlasů</h3>
+            <p>Přirozené odstíny a individuální přístup.</p>
+            <p class="price">Od 1 500 Kč</p>
+        </div>
+
+        <div class="service">
+            <h3>Balayage</h3>
+            <p>Jemné prosvětlení a elegantní přechody.</p>
+            <p class="price">Od 2 500 Kč</p>
+        </div>
+
+        <div class="service">
+            <h3>Vlasová péče</h3>
+            <p>Regenerace, hydratace a zdravý lesk.</p>
+            <p class="price">Od 650 Kč</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="contact" id="kontakt">
+    <p class="subtitle">Your moment</p>
+    <h2>Čas jen pro vás.</h2>
+    <p>Kadeřnictví Větka · Praha</p>
+    <p>Pondělí–pátek: 9:00–18:00</p>
+    <p>Objednávky: kontakt bude doplněn.</p>
+</section>
+
+</main>
+
+<footer>
+    <p>© 2026 Kadeřnictví Větka</p>
+    <p>Designed by Web by Nicky</p>
+    <p>Ukázkový web – fiktivní kadeřnictví</p>
+</footer>
+
+</body>
+</html>
